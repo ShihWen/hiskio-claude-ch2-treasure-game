@@ -16,7 +16,7 @@ No tests, linter, or type checker are configured. There is no `tsconfig.json` an
 
 A client-only React 18 + Vite single-page game exported from Figma Make. There is no backend, routing, or persistence.
 
-All game logic and UI live in `src/App.tsx`. Three chests are created and one randomly holds the treasure. Opening the treasure scores +100 and a skeleton scores -50. The game ends when the treasure is found or every chest is open. Animations use `motion/react`; images and audio are imported as ES modules from `src/assets` and `src/audios`.
+All game logic and UI live in `src/App.tsx`. Three chests are created and one randomly holds the treasure. Opening the treasure scores +166 and a skeleton scores -50. The game ends when the treasure is found or every chest is open. Animations use `motion/react`; images and audio are imported as ES modules from `src/assets` and `src/audios`.
 
 `src/components/ui/` is the stock shadcn/ui set. `App.tsx` uses only `button`; the rest is available but unused.
 
